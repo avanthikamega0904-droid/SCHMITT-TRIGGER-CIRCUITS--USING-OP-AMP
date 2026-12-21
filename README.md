@@ -37,20 +37,21 @@ R2=39 KΩ
 
 # CICUIT DIAGRAM:
 <img width="596" height="422" alt="image" src="https://github.com/user-attachments/assets/8a8c3132-5c84-41ea-965e-e5ebd23c1eda" />
+<img width="934" height="521" alt="image" src="https://github.com/user-attachments/assets/13b55bd7-efa5-4127-8f33-f757efdf7bf0" />
+
 # MODEL GRAPH:
 <img width="548" height="416" alt="image" src="https://github.com/user-attachments/assets/f741280b-b7e5-4dfb-8fb2-5f4c28cfb968" />
 
 
-# PRACTICAL GRPAH:
-PASTE UR GRAPH HERE
-
+# PRACTICAL GRAPH
+<img width="1600" height="1549" alt="image" src="https://github.com/user-attachments/assets/19637e05-5843-44f3-a6be-0bc8731bb165" />
 
 # TABULATION:
 
 | Signal Type          | Amplitude (V) | Time Period (ms) | Frequency (Hz) |
-|----------------------|--------------|------------------|----------------|
-| Sine Wave Input      |              |                  |                |
-| Square Wave Output   |              |                  |                |
+|----------------------|--------------|------------------ |----------------|
+| Sine Wave Input      |    10.20V    |       2.20ms      |   455.0Hz      |
+| Square Wave Output   |     8.40V    |       2.20ms      |   455.0Hz      |
 
   # RESULT:
 Thus a Schmitt trigger is designed and tested using op-amp IC 741.
